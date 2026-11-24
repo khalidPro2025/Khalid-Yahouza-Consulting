@@ -1,0 +1,11 @@
+0000000000000000000000000000000000000000 564b1a37d61df7d6613acf1f20d0595f3abff1d8 Khalid Yahouza <khalid929394@gmail.com> 1795204226 +0000	commit (initial): Initial release - Orognis Consulting V2
+564b1a37d61df7d6613acf1f20d0595f3abff1d8 34c71bc66ce348b6b058d674566d752166627b99 Khalid Yahouza <khalid929394@gmail.com> 1795204838 +0000	commit (amend): Initial release - Orognis Consulting V2
+34c71bc66ce348b6b058d674566d752166627b99 34c71bc66ce348b6b058d674566d752166627b99 Khalid Yahouza <khalid929394@gmail.com> 1795205823 +0000	reset: moving to HEAD
+34c71bc66ce348b6b058d674566d752166627b99 0ecf87ad4e7c38e3b993172fe6ea7d681bac1f92 Khalid Yahouza <khalid929394@gmail.com> 1795205846 +0000	pull --rebase origin main (start): checkout 0ecf87ad4e7c38e3b993172fe6ea7d681bac1f92
+0ecf87ad4e7c38e3b993172fe6ea7d681bac1f92 fad8b141a2b96d1589444d847d5864bf671050ca Khalid Yahouza <khalid929394@gmail.com> 1795205866 +0000	commit: Update Orognis Consulting V2
+fad8b141a2b96d1589444d847d5864bf671050ca 3a0e1cea71025592bcde7f2dc591249f40d8827c Khalid Yahouza <khalid929394@gmail.com> 1795206196 +0000	commit (amend): Update Orognis Consulting V2
+3a0e1cea71025592bcde7f2dc591249f40d8827c 3a0e1cea71025592bcde7f2dc591249f40d8827c Khalid Yahouza <khalid929394@gmail.com> 1795206196 +0000	rebase (continue) (finish): returning to refs/heads/main
+3a0e1cea71025592bcde7f2dc591249f40d8827c 1a938e0d095aef7da1bfa42163a9ab4c1d4f5edc Khalid Yahouza <khalid929394@gmail.com> 1795347850 +0000	commit: content: mise à jour du positionnement et des expertises
+1a938e0d095aef7da1bfa42163a9ab4c1d4f5edc 0f544d89adcfd8e76b970298aaa2fe618feef8ed Khalid Yahouza <khalid929394@gmail.com> 1795348059 +0000	commit: content: correction description presse et media training
+0f544d89adcfd8e76b970298aaa2fe618feef8ed 8b91b52320bb78772e80ce9949034c3c14b55253 Khalid Yahouza <khalid929394@gmail.com> 1795348955 +0000	commit: config: ajout du déploiement Cloudflare Workers
+8b91b52320bb78772e80ce9949034c3c14b55253 2877d34ce0e40a51a8def54b0b334a1e3203f0e8 Khalid Yahouza <khalid929394@gmail.com> 1795530754 +0000	commit: Initial commit: KHALID YAHOUZA CONSULTING
