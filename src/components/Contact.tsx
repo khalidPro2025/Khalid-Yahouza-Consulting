@@ -3,7 +3,7 @@ import { ArrowUpRight, CheckCircle2, Clock, Mail, MapPin, Send } from "lucide-re
 import { EXPERTISES } from "../data/expertises";
 import { useReveal } from "../hooks/useReveal";
 
-const EMAIL = "contact@khalidyahouza.com";
+const EMAIL = "khalid929394@gmail.com";
 
 export default function Contact() {
   const head = useReveal<HTMLDivElement>(0.2);

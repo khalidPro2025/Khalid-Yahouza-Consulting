@@ -350,6 +350,34 @@ export default function App() {
                   API et solutions numériques adaptées aux besoins.
                 </p>
               </article>
+
+              <article className="portfolio-card">
+                <div className="icon-box">
+                  <Globe size={24} />
+                </div>
+                <h3>Orognis Consulting</h3>
+                <p>
+                  Conception et déploiement d'un site Web institutionnel
+                  professionnel, avec nom de domaine personnalisé,
+                  configuration DNS et mise en place de messageries
+                  professionnelles.
+                </p>
+                <div className="portfolio-tags">
+                  <span>React</span>
+                  <span>Vite</span>
+                  <span>Cloudflare</span>
+                  <span>DNS</span>
+                  <span>Email professionnel</span>
+                </div>
+                <a
+                  href="https://www.orognisconsulting.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="portfolio-link"
+                >
+                  Visiter le site <ArrowRight size={16} />
+                </a>
+              </article>
             </div>
 
             <div className="portfolio-cta">
@@ -557,7 +585,7 @@ export default function App() {
                 </label>
                 <label>
                   Téléphone
-                  <input type="tel" placeholder="+33 6 00 00 00 00" />
+                  <input type="tel" placeholder="+221 78 294 29 62" />
                 </label>
               </div>
 
@@ -602,14 +630,14 @@ export default function App() {
               </p>
 
               <div className="contact-list">
-                <a href="mailto:contact@khalidyahouza.com">
-                  <Mail size={18} /> contact@khalidyahouza.com
+                <a href="mailto:khalid929394@gmail.com">
+                  <Mail size={18} /> khalid929394@gmail.com
                 </a>
                 <a href="tel:+33600000000">
-                  <Phone size={18} /> +33 6 00 00 00 00
+                  <Phone size={18} /> +221 78 294 29 62
                 </a>
                 <span>
-                  <MapPin size={18} /> France / interventions à distance
+                  <MapPin size={18} /> Dakar, Sénégal — interventions au Sénégal et à distance à l’international
                 </span>
                 <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">
                   <Globe size={18} /> LinkedIn
