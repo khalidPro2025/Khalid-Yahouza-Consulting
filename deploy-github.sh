@@ -14,8 +14,8 @@ set -e
 # === Variables ===
 GIT_USER="khalidPro2025"
 REPO_NAME="Khalid-Yahouza-Consulting"
-SSH_KEY_PATH="$HOME/.ssh/id_ed25519"
-SSH_PUB_KEY="$HOME/.ssh/id_ed25519.pub"
+SSH_KEY_PATH="$HOME/.ssh/id_ed25519_orognis"
+SSH_PUB_KEY="$HOME/.ssh/id_ed25519_orognis.pub"
 SSH_EMAIL="khalid929394@gmail.com"
 REMOTE_URL="git@github.com:${GIT_USER}/${REPO_NAME}.git"
 BRANCH="main"

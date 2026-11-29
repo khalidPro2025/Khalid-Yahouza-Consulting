@@ -1,13 +1,30 @@
-node_modules/
+# Build Vite
 dist/
+
+# Cache
+.cache/
+.vite/
+# Dépendances
+node_modules/
+
+# Variables et secrets
 .env
 .env.*
 !.env.example
-*.log
-.DS_Store
-.vscode/
-.idea/
 
-# Sauvegardes locales
-backup-src-*/
+# Fichiers de sauvegarde
+backup-*/
+*.bak
 *.backup
+
+# Logs
+*.log
+npm-debug.log*
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.swp
