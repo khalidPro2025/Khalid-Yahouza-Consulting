@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 import {
   ArrowRight,
   Briefcase,
@@ -149,6 +149,54 @@ const testimonials = [
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitMessage, setSubmitMessage] = useState("");
+  const [submitSuccess, setSubmitSuccess] = useState(false);
+
+  const handleQuoteSubmit = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setSubmitting(true);
+    setSubmitMessage("");
+
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+
+    const payload = {
+      name: String(formData.get("name") || ""),
+      company: String(formData.get("company") || ""),
+      email: String(formData.get("email") || ""),
+      phone: String(formData.get("phone") || ""),
+      service: String(formData.get("service") || ""),
+      message: String(formData.get("message") || ""),
+    };
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Échec de l'envoi.");
+      }
+
+      setSubmitSuccess(true);
+      setSubmitMessage("Votre demande a été envoyée avec succès. Nous vous répondrons rapidement.");
+      form.reset();
+    } catch (error) {
+      setSubmitSuccess(false);
+      setSubmitMessage(
+        error instanceof Error
+          ? error.message
+          : "Une erreur est survenue. Veuillez réessayer."
+      );
+    } finally {
+      setSubmitting(false);
+    }
+  };
 
   return (
     <div className="site">
@@ -565,33 +613,33 @@ export default function App() {
 
             <form
               className="quote-form"
-              onSubmit={(event) => event.preventDefault()}
+              onSubmit={handleQuoteSubmit}
             >
               <div className="form-row">
                 <label>
                   Nom complet
-                  <input type="text" placeholder="Votre nom" required />
+                  <input type="text" name="name" placeholder="Votre nom" required />
                 </label>
                 <label>
                   Entreprise
-                  <input type="text" placeholder="Nom de l’entreprise" />
+                  <input type="text" name="company" placeholder="Nom de l’entreprise" />
                 </label>
               </div>
 
               <div className="form-row">
                 <label>
                   Email
-                  <input type="email" placeholder="vous@entreprise.com" required />
+                  <input type="email" name="email" placeholder="vous@entreprise.com" required />
                 </label>
                 <label>
                   Téléphone
-                  <input type="tel" placeholder="+221 78 294 29 62" />
+                  <input type="tel" name="phone" placeholder="+221 78 294 29 62" />
                 </label>
               </div>
 
               <label>
                 Service concerné
-                <select defaultValue="" required>
+                <select name="service" defaultValue="" required>
                   <option value="" disabled>
                     Sélectionner un service
                   </option>
@@ -606,14 +654,20 @@ export default function App() {
               <label>
                 Message
                 <textarea
+                  name="message"
                   placeholder="Décrivez votre besoin, votre contexte et vos objectifs..."
                   required
                 />
               </label>
 
-              <button className="btn btn-primary" type="submit">
-                Envoyer la demande <Send size={18} />
+              <button className="btn btn-primary" type="submit" disabled={submitting}>
+                {submitting ? "Envoi en cours..." : "Envoyer la demande"} <Send size={18} />
               </button>
+              {submitMessage && (
+                <p role="status" aria-live="polite" className={submitSuccess ? "form-success" : "form-error"}>
+                  {submitMessage}
+                </p>
+              )}
             </form>
           </div>
         </section>
